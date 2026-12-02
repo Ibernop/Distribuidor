@@ -981,7 +981,7 @@ function abrirFinanceiro() {
 // ---------- Escalões de quantidade (por gama e peso, tabela Ownat) e descontos ----------
 // Regra: os sacos da mesma gama e do mesmo peso somam para o escalão (pode misturar sabores).
 // Os descontos não se acumulam (fica o melhor entre desconto do cliente, promoção e escalão), exceto 2% de pré-pagamento.
-const PP_DESCONTO = 2;
+const PP_DESCONTO = 0;
 const r2 = v => Math.round(v * 100) / 100;
 function produtoDaChave(k) { const pid = k.split('_')[0]; return produtos.find(x => String(x.id) === pid); }
 function tamanhoDaChave(k) { const [pid, ...l] = k.split('_'); const p = produtos.find(x => String(x.id) === pid); return p && p.tamanhos.find(t => t.label === l.join('_')); }
